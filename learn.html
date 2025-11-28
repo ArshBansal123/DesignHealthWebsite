@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Learn - HealthHero Kids</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #7bb3ff;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    width: 92%;
+    max-width: 1200px;
+    background: #eaf4ff;
+    padding: 30px;
+    border-radius: 25px;
+    margin: 25px;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
+  }
+
+  .logo { height: 120px; }
+
+  .nav-buttons a {
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-size: 20px;
+    color: white;
+    margin-left: 10px;
+    font-weight: bold;
+  }
+
+  .home  { background: #ffb47d; }
+  .learn { background: #8ed1ff; }
+  .quiz  { background: #d5d9ff; }
+  .contact { background-color: #9fe7c2; }
+ 
+  h1 {
+    font-size: 32px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+
+  .section {
+    margin-bottom: 90px;
+  }
+
+ 
+  .content-row {
+    display: flex;
+    gap: 25px;
+  }
+
+
+  .image-box {
+    width: 40%;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+.image-box img {
+    width: 80%;    
+    max-width: 350px; 
+    border-radius: 12px;
+}
+
+
+
+  .info-boxes {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .info-card {
+    background: white;
+    padding: 18px 20px;
+    border-radius: 18px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.12);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 17px;
+  }
+
+  .info-card img {
+    width: 35px;
+    margin-top: 5px;
+  }
+
+  .bottom-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+  .quiz-btn {
+    padding: 14px 30px;
+    background: #7a9cff;
+    border-radius: 40px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #333;
+  }
+
+  .footer a {
+    text-decoration: none;
+    color: #333;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="navbar">
+    <img src="logo.png" class="logo">
+
+    <div class="nav-buttons">
+      <a href="index.html" class="home">Home</a>
+      <a href="learn.html" class="learn">Learn</a>
+      <a href="quiz.html" class="quiz">Quiz</a>
+      <a href="contact.html" class="contact">Contact</a>
+    </div>
+  </div>
+
+  <div id="fever" class="section">
+
+    <h1>Understanding Fever</h1>
+
+    <div class="content-row">
+
+      <div class="image-box">
+        <img src="fever.png" alt="Fever Image">
+      </div>
+
+      <div class="info-boxes">
+
+        <div class="info-card">
+          <img src="illness_icon.png">
+          <div>
+            <b>What is Fever?</b><br>
+            Fever happens when the body's temperature rises to fight germs. It is a natural defense and usually means the body is working hard to stay healthy.
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="symptoms_icon.png">
+          <div>
+            <b>Common Symptoms:</b><br>
+            • Warm forehead<br>
+            • Shivering or sweating<br>
+            • Tiredness<br>
+            • Headache<br>
+            • Body aches
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="treatment_icon.png">
+          <div>
+            <b>Treatment:</b><br>
+            • Drink plenty of water<br>
+            • Rest well<br>
+            • Wear light clothing<br>
+            • Use a cool cloth on the forehead<br>
+            • Visit a doctor if fever lasts more than 2 days
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <div id="cough" class="section">
+
+    <h1>Understanding Cough</h1>
+
+    <div class="content-row">
+
+      <div class="image-box">
+        <img src="cough.png" alt="Cough Image">
+      </div>
+
+      <div class="info-boxes">
+
+        <div class="info-card">
+          <img src="illness_icon.png">
+          <div>
+            <b>What is Cough?</b><br>
+            A cough helps clear mucus or irritants from the throat. It may be caused by infection, dust, or allergies.
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="symptoms_icon.png">
+          <div>
+            <b>Common Symptoms:</b><br>
+            • Scratchy or sore throat<br>
+            • Chest discomfort<br>
+            • Mucus coming out<br>
+            • Tiredness from frequent coughing
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="treatment_icon.png">
+          <div>
+            <b>Treatment:</b><br>
+            • Warm fluids like soup or tea<br>
+            • Honey (for kids above 1 year)<br>
+            • Steam inhalation<br>
+            • Avoid cold drinks<br>
+            • Seek medical help if cough lasts more than a week
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <div id="hygiene" class="section">
+
+    <h1>Understanding Hygiene</h1>
+
+    <div class="content-row">
+
+      <div class="image-box">
+        <img src="hygiene.png" alt="Hygiene Image">
+      </div>
+
+      <div class="info-boxes">
+
+        <div class="info-card">
+          <img src="illness_icon.png">
+          <div>
+            <b>Why Hygiene Is Important?</b><br>
+            Good hygiene protects us from germs and keeps our body fresh and healthy every day.
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="symptoms_icon.png">
+          <div>
+            <b>Poor Hygiene Can Cause:</b><br>
+            • Skin infections<br>
+            • Bad smell<br>
+            • Stomach illnesses<br>
+            • Tooth decay<br>
+            • Germ spreading
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="treatment_icon.png">
+          <div>
+            <b>Healthy Habits:</b><br>
+            • Wash hands often<br>
+            • Brush teeth twice a day<br>
+            • Bath regularly<br>
+            • Keep nails short<br>
+            • Wear clean clothes
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <div id="nutrition" class="section">
+
+    <h1>Understanding Nutrition</h1>
+
+    <div class="content-row">
+
+      <div class="image-box">
+        <img src="nutrition.png" alt="Nutrition Image">
+      </div>
+
+      <div class="info-boxes">
+
+        <div class="info-card">
+          <img src="illness_icon.png">
+          <div>
+            <b>What Is Nutrition?</b><br>
+            Nutrition is getting the right food that helps the body grow strong, stay active, and prevent sickness.
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="symptoms_icon.png">
+          <div>
+            <b>Poor Nutrition Can Lead To:</b><br>
+            • Weakness<br>
+            • Low energy<br>
+            • Slow growth<br>
+            • Low immunity<br>
+            • Unhealthy weight
+          </div>
+        </div>
+
+        <div class="info-card">
+          <img src="treatment_icon.png">
+          <div>
+            <b>Healthy Eating Tips:</b><br>
+            • Eat fruits and vegetables<br>
+            • Drink enough water<br>
+            • Reduce junk food<br>
+            • Have balanced meals<br>
+            • Include protein-rich foods
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <div class="bottom-buttons">
+    <button class="quiz-btn" onclick="location.href='quiz.html'">Take Quiz</button>
+  </div>
+
+  <div class="footer">
+    <a href="#">Contact Us</a> |
+    <a href="#">Privacy Policy</a>
+    <p>© 2025 HealthHero Kids</p>
+  </div>
+
+</div>
+
+</body>
+</html>

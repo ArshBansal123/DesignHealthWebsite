@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HealthHero Kids - Quiz</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #7bb3ff;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar {
+    width: 100%;
+    background: #4d8de0;
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .navbar a {
+    background: white;
+    padding: 8px 18px;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 15px;
+  }
+
+  .navbar a:hover {
+    background: #dff1ff;
+  }
+
+  .quiz-banner {
+    width: 70%;
+    max-width: 1000px;
+    margin-top: 20px;
+  }
+
+  .quiz-banner img {
+    width: 100%;
+    border-radius: 18px;
+  }
+
+  .quiz-box {
+    width: 90%;
+    max-width: 900px;
+    background: #fff;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 18px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  }
+
+  h2 {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .question {
+    background: #f2f8ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #d8eaff;
+  }
+
+  label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-size: 15px;
+    padding: 6px;
+    border-radius: 6px;
+  }
+
+  label:hover {
+    background: #e9f3ff;
+  }
+
+  button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    background: #8ed1ff;
+    border: none;
+    border-radius: 10px;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 16px;
+  }
+
+  button:hover {
+    background: #5cbcff;
+  }
+
+  #result {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    display: none;
+    text-align: center;
+  }
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="learn.html">Learn</a>
+  <a href="quiz.html" style="background:#ffd28b;">Quiz</a>
+  <a href="contact.html" class="contact">Contact</a>
+</div>
+
+
+<div class="quiz-banner">
+  <img src="quizphoto.png" alt="Quiz Time Banner">
+</div>
+
+<div class="quiz-box">
+ 
+
+
+  <div class="question">
+    <p><b>1. What is a common symptom of fever?</b></p>
+    <label><input type="radio" name="q1" value="correct">High body temperature 🌡️ </label>
+    <label><input type="radio" name="q1" value="wrong">Itchy skin 🤕 </label>
+    <label><input type="radio" name="q1" value="wrong">Ear pain 👂 </label>
+  </div>
+
+
+  <div class="question">
+    <p><b>2. What is the best first step to treat a cough at home?</b></p>
+    <label><input type="radio" name="q2" value="correct">Drink warm fluids ☕ </label>
+    <label><input type="radio" name="q2" value="wrong">Eat junk food 🍟 </label>
+    <label><input type="radio" name="q2" value="wrong">Avoid drinking water 🚫 </label>
+  </div>
+
+
+  <div class="question">
+    <p><b>3. Good hygiene helps prevent…</b></p>
+    <label><input type="radio" name="q3" value="correct">Many common illnesses 🧼 </label>
+    <label><input type="radio" name="q3" value="wrong"> Only fever🤒 </label>
+    <label><input type="radio" name="q3" value="wrong">Nothing at all 🙅 </label>
+  </div>
+
+
+  <div class="question">
+    <p><b>4. Eating fruits and vegetables helps improve…</b></p>
+    <label><input type="radio" name="q4" value="correct">Immunity and growth 🥦 </label>
+    <label><input type="radio" name="q4" value="wrong">Cough only 😮‍💨 </label>
+    <label><input type="radio" name="q4" value="wrong">Nothing important 💤 </label>
+  </div>
+
+
+  <div class="question">
+    <p><b>5. Washing hands is especially important before…</b></p>
+    <label><input type="radio" name="q5" value="correct">Eating food 🍽️ </label>
+    <label><input type="radio" name="q5" value="wrong">Sleeping 🛏️ </label>
+    <label><input type="radio" name="q5" value="wrong">Watching TV 📺 </label>
+  </div>
+
+  <button onclick="calculateScore()">Submit Quiz</button>
+
+  <div id="result"></div>
+
+</div>
+
+<script>
+function calculateScore() {
+  let score = 0;
+  for (let i = 1; i <= 5; i++) {
+    let answer = document.querySelector(`input[name='q${i}']:checked`);
+    if (answer && answer.value === "correct") score++;
+  }
+  document.getElementById("result").style.display = "block";
+  document.getElementById("result").innerHTML = "Your Score: " + score + "/5";
+}
+</script>
+
+</body>
+</html>

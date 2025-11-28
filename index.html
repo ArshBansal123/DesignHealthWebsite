@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HealthHero Kids</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #7bb3ff;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    width: 92%;
+    max-width: 1100px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    margin: 20px;
+  }
+
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 50px;
+  }
+
+  .logo {
+    height: 120px;
+  }
+
+  .nav-buttons a {
+    text-decoration: none;
+    padding: 10px 16px;
+    margin-left: 8px;
+    border-radius: 12px;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+  }
+
+  .home { background-color: #ffb47d; }
+  .learn { background-color: #8ed1ff; }
+  .quiz  { background-color: #d5d9ff; }
+  .contact { background-color: #9fe7c2; }
+
+  .intro-box {
+    background: #f2f8ff;
+    border-radius: 18px;
+    border: 2px solid #d8eaff;
+    padding: 20px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+  }
+
+  .intro-box img {
+    width: 45%;
+    border-radius: 15px;
+    padding-top: 30px;
+  }
+
+  .intro-text {
+    width: 55%;
+  }
+
+  .intro-text h1 {
+    margin-top: 0;
+    font-size: 32px;
+    color: #333;
+  }
+
+  .intro-text p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #444;
+  }
+
+  
+  .topics {
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .topic {
+    padding: 22px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    text-decoration: none;
+    display: block;
+  }
+
+  .fever     { background-color: #ffc7a6; }
+  .cough     { background-color: #b5ebb4; }
+  .hygiene   { background-color: #ccecff; }
+  .nutrition { background-color: #ffefb2; }
+
+
+  .footer {
+    margin-top: 35px;
+    text-align: center;
+    font-size: 14px;
+    color: #444;
+  }
+
+  .footer a { color: #444; text-decoration: none; }
+
+</style>
+</head>
+
+<body>
+<div class="container">
+
+
+  <div class="navbar">
+    <img src="logo.png" class="logo">
+    <div class="nav-buttons">
+      <a href="index.html" class="home">Home</a>
+      <a href="learn.html" class="learn">Learn</a>
+      <a href="quiz.html" class="quiz">Quiz</a>
+      <a href="contact.html" class="contact">Contact</a>
+    </div>
+  </div>
+
+ 
+  <div class="intro-box">
+    <img src="doctor.png" alt="Doctor Image">
+    <div class="intro-text">
+      <h1>Welcome to HealthHero Kids!</h1>
+      <p>
+        Kids often get confused when they fall sick or see others feeling unwell.
+        They may not understand what causes fever, cough, or stomach issues.
+      </p>
+      <p>
+        This website helps children learn about everyday illnesses, symptoms,
+        hygiene and healthy habits in a simple and fun way.
+      </p>
+      <p>
+        Choose a topic below and start learning!
+      </p>
+    </div>
+  </div>
+
+ 
+  <div class="topics">
+    <a href="learn.html#fever" class="topic fever">Fever</a>
+    <a href="learn.html#cough" class="topic cough">Cough</a>
+    <a href="learn.html#hygiene" class="topic hygiene">Hygiene</a>
+    <a href="learn.html#nutrition" class="topic nutrition">Nutrition</a>
+  </div>
+
+
+  <div class="footer">
+    <a href="#">Contact Us</a> |
+    <a href="#">Privacy Policy</a>
+    <p>© 2025 HealthHero Kids</p>
+  </div>
+
+</div>
+</body>
+</html>
